@@ -1,0 +1,12 @@
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+body.pagina-login { min-height: 100vh; display: flex; justify-content: center; align-items: center; background: #f1f5f9; padding: 20px; }
+.login-container { width: 100%; max-width: 390px; background: white; padding: 35px; border-radius: 10px; box-shadow: 0 3px 12px rgba(0,0,0,.10); }
+.login-container h2 { text-align: center; color: #0f172a; font-size: 30px; }
+.subtitulo { text-align: center; color: #64748b; margin: 8px 0 25px; }
+.input-group { margin-bottom: 18px; }
+.input-group label { display: block; margin-bottom: 7px; color: #334155; font-weight: bold; }
+.input-group input { width: 100%; padding: 12px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 15px; }
+.login-container button { width: 100%; padding: 12px; border: 0; border-radius: 6px; background: #0284c7; color: white; font-size: 16px; font-weight: bold; cursor: pointer; }
+.login-container button:hover { background: #0369a1; }
+.erro { color: #dc2626; text-align: center; margin-top: 12px; }
+.dica { text-align: center; color: #64748b; font-size: 13px; margin-top: 20px; }
